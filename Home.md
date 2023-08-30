@@ -14,7 +14,7 @@ For linux open the terminal and
 
 `sudo apt-get install unzip`
 
-`unzip baspacegame-main.zip -d ~/Desktop` # after -d put the game's destination if you want a custom one default is the Desktop
+`unzip baspacegame-main.zip -d ~/Desktop` # after -d put the game's destination if you want a custom one, the default is the Desktop
 
 `cd ~/Desktop/mispace`
 
