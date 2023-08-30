@@ -6,13 +6,9 @@ For linux change branch to "linux" and from the terminal
 
 #install dependencies
 
-`unzip badspacegame-linux.zip`
+`sudo apt install python3-tk`
 
-`cd badspacegame-linux`
-
-`chmod +x install_dependencies_linux.sh`
-
-`./install_dependencies_linux.sh`
+`pip install pygame`
 
 #run game
 
