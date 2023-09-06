@@ -18,4 +18,4 @@ For linux open the terminal and
 
 `cd ~/Desktop/mispace`
 
-`python3 mispace.py`
+`python3 exo-stellar.py`
